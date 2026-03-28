@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Fire UI</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #1e1e1e;
+  color: white;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(90deg, #7fd3ff, #4da6ff);
+  padding: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Video Section */
+.video-section {
+  padding: 30px 15px;
+}
+
+.video-title {
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.video-box {
+  max-width: 350px;
+  margin: auto;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+video {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* Card */
+.card-wrapper {
+  padding: 40px 15px;
+}
+
+.card {
+  max-width: 350px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 20px;
+  background: #111;
+  position: relative;
+  box-shadow: 0 0 25px rgba(0,0,0,0.6);
+}
+
+/* Gradient border */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 22px;
+  background: linear-gradient(45deg, red, orange, yellow, green, blue, violet);
+  z-index: -1;
+}
+
+/* Card Content */
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+}
+
+.badges {
+  margin-bottom: 5px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  margin-right: 5px;
+}
+
+.new {
+  background: red;
+}
+
+.premium {
+  background: purple;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 5px;
+}
+
+.stars {
+  color: gold;
+  margin-top: 8px;
+}
+
+/* Install Button */
+.install-btn {
+  margin-top: 20px;
+  display: block;
+  padding: 15px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  background: linear-gradient(90deg, #00ff99, #00cc66);
+  box-shadow: 0 0 15px rgba(0,255,150,0.6);
+  transition: 0.3s;
+}
+
+.install-btn:hover {
+  transform: scale(1.05);
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">Garena Free Fire Team</div>
+
+<div class="video-section">
+  <div class="video-title">WATCH FULL VIDEO</div>
+
+  <div class="video-box">
+    <video controls>
+      <source src="/New Project 157 [6A00721].mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+<div class="card-wrapper">
+  <div class="card">
+
+    <div class="card-top">
+      <img src="/1774674915279.png" alt="app">
+
+      <div>
+        <div class="badges">
+          <span class="badge new">NEW</span>
+          <span class="badge premium">PREMIUM</span>
+        </div>
+
+        <div class="title">FREE FIRE PANEL </div>
+        <div class="subtitle">FREE FIRE PANEL UNLIMITED ACCESS</div>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+
+    <a href="https://aff.earnsiozone.in/click/u/66/o/1?source=Crony2web" class="install-btn">⬇ Install</a>
+
+  </div>
+</div>
+
+</body>
+</html>
